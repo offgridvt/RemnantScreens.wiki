@@ -1,0 +1,393 @@
+Step-by-step procedures (SOPs) for the people who prepare and run the slides each week with RemnantScreens. No experience with the app is needed. Each procedure can be printed on its own and kept by the computer.
+
+It is written for version 0.4.0. If a button has a different name in the app, please [report it](https://github.com/offgridvt/RemnantScreens/issues) so the guide can be fixed. Setting up a new computer is in [Installing and setting up RemnantScreens](Install-and-Setup).
+
+| SOP | When |
+| --- | --- |
+| [1. Find your way around](#sop-1-find-your-way-around) | Read once, before anything else |
+| [2. Prepare the schedule](#sop-2-prepare-the-schedule) | During the week |
+| [3. Run the service](#sop-3-run-the-service) | Every service |
+| [4. Hymns and songs](#sop-4-hymns-and-songs) | When preparing or during the service |
+| [5. Bible passages and readings](#sop-5-bible-passages-and-readings) | When preparing or during the service |
+| [6. Announcements, pictures and videos](#sop-6-announcements-pictures-and-videos) | During the week |
+| [7. Remote control from a phone or tablet](#sop-7-remote-control-from-a-phone-or-tablet) | When the speaker moves the slides |
+| [8. Backing up the library](#sop-8-backing-up-the-library) | Monthly, and after big changes |
+| [9. Pack a service](#sop-9-pack-a-service) | To run a service on another computer, or as a spare |
+| [10. CCLI usage report](#sop-10-ccli-usage-report) | When the church reports song use |
+| [11. When something goes wrong](#sop-11-when-something-goes-wrong) | Keep it handy |
+
+---
+
+## SOP 1. Find your way around
+
+**The two screens.** RemnantScreens uses two screens. The **studio window** is on the computer's own screen, where you work. The **sanctuary screen** (the projector or TV) shows only the slides. What you do in the studio window never shows on the sanctuary screen until you send it there ("go live").
+
+**The studio window:**
+
+- **Toolbar** (top): whether the sanctuary screen is connected and showing, **Turn output on/off**, **Default slide**, **Background only** and **Clear text**.
+- **Order of service** (left): the schedule for the service, one part per line, with a small picture of each part's first slide (in a narrow window the pictures are left out to make room for the names).
+- **Tabs** (middle): **Hymns**, **Songs**, **Bible**, **Readings**, **Announcements**, **Media**, **Freeform**, and the gear at the right end, which is **Settings** (hold the pointer over it and it says *Settings*). Each tab has a small picture beside its name. A tab with nothing in it yet shows a picture and a hint saying what to do. Click something in a tab to look at its slides; nothing goes live.
+- **Live** and **Next** (right): what the sanctuary screen shows now, and what comes next. **◀ Previous** and **Next ▶** move through the slides.
+- **Status bar** (bottom): the app's messages, and the remote control's address and PIN when it is on.
+
+**Gold means live.** The Live preview has a gold frame, and the part of the order of service that is on the sanctuary screen is framed in gold and marked **Live**. The window is night blue or light, following the computer's dark or light setting; the gold is the same in both.
+
+**Words to know:**
+
+- **Go live:** send something to the sanctuary screen.
+- **Default slide:** the church's welcome slide, with the seasonal photo, logo and wording. It shows before and after the service and between items.
+- **Background only:** the default slide's picture with no words or logo, for prayer or quiet moments.
+- **Clear text:** takes the words off the screen but leaves the background.
+- **Schedule:** the order of service for one day. **Template:** a pattern for making schedules.
+- **Library:** the folder that holds all the hymns, songs, schedules and pictures.
+- **Pack:** one file that holds one service and every file it uses, for another computer or a USB stick (SOP 9).
+
+**The keys** (they work only while the studio window is in front, and not while you type in a box):
+
+| Do this | Press |
+| --- | --- |
+| Next slide | Right arrow, Down arrow, Space, Page Down (or the clicker) |
+| Previous slide | Left arrow, Up arrow, Page Up |
+| Next / previous part of the service | Shift+Right / Shift+Left |
+| Go live with what you picked | Enter |
+| Default slide | D |
+| Background only | Esc |
+| Clear text on or off | C |
+| Jump to verse 1 to 9 of the hymn on screen | 1 to 9 |
+| Find a hymn | Ctrl+F (⌘F on a Mac) |
+| Look up a Bible passage | Ctrl+L (⌘L on a Mac) |
+
+**With the mouse:** click a part, a hymn or a slide to look at it. Double-click it to send it to the sanctuary screen.
+
+There is no black screen button. Use **Background only** (Esc) instead.
+
+---
+
+## SOP 2. Prepare the schedule
+
+Do this during the week, at home or at church. Allow 15 to 30 minutes.
+
+**You need:** the order of service from the pastor or program leader: hymn numbers, songs, Bible passages, readings, special items.
+
+1. Open RemnantScreens. If a schedule is already open, click **Close** at the top of the Order of service panel to go back to the list.
+2. At the top of the Order of service panel:
+   1. **New schedule for:** pick the service's date.
+   2. **From template:** pick the template for this kind of service, or **Empty schedule**.
+   3. Click **Make schedule**. The new schedule opens with the template's parts, such as *Opening hymn* and *Scripture reading*, each with *Nothing in it yet*.
+3. Fill each part. For each one, find the item in its tab (SOPs 4 to 6), click it so it is picked, then click the part in the Order of service and click **Put here**. Or drag the item from the tab onto the part.
+4. For a part that should show the welcome slide, click the part and click **Default slide**.
+5. Add anything extra:
+   - **Add picked item** adds the item you picked to the end.
+   - **Add default slide** adds the default slide to the end.
+   - **Add part** adds an empty part; type its name and press Enter.
+   - Dragging an item onto the gap between two parts puts it there.
+6. Tidy up. Click a part to see its buttons:
+   - **↑** / **↓** or dragging moves it;
+   - **Rename** changes its name;
+   - **Empty** takes the item out but keeps the part;
+   - **✕** removes the part (it asks first);
+   - **Hide credit** / **Show credit** leaves off or shows the small credit line on a hymn or song;
+   - **Look** gives this part its own background or transition. It then shows **Own look**.
+7. Check it. Click each part in turn and look at its slides in the middle. Check the hymn numbers, verses and passages against the bulletin. A part that still says *Nothing in it yet* needs filling or removing.
+8. Changes save as you go. Click **Close** when done.
+
+**If the library is shared** between a home computer and the church computer, finish your changes on one computer before opening the schedule on the other. If you see *This schedule is also open on…*, make changes on one computer only; the one saved last wins.
+
+**Reusing an order of service.** To keep this order for later weeks, click **Save as template** while the schedule is open.
+
+**Taking the service to another computer.** Click **Pack…** at the top of the Order of service panel to save the service as one file. See [SOP 9](#sop-9-pack-a-service).
+
+**Deleting an old schedule.** In the list of schedules, click **Delete** next to it. It asks first and can't be undone.
+
+---
+
+## SOP 3. Run the service
+
+### Before the service (arrive 20 to 30 minutes early)
+
+1. Turn on the projector or TV, then the computer. Open RemnantScreens.
+2. Check the toolbar. It should say **Sanctuary:** and the screen's name. If it says *not connected*, see [SOP 11](#sop-11-when-something-goes-wrong).
+3. Click **Turn output on**. The sanctuary screen shows the default slide. (If it is already on, the button says **Turn output off**; leave it.)
+4. In the Order of service panel, click today's schedule (the dates show as MM/DD/YYYY). If the service comes as a pack, click **Open a pack…** instead and choose the pack ([SOP 9](#sop-9-pack-a-service)).
+5. Read any yellow warning at the top of the schedule:
+   - *A file this service needs is not ready on this computer* means a picture, video or song is still in the cloud or missing. Click **Download now**, wait a minute, then **Check again**. If a file is missing, tell the person who prepared the schedule.
+6. Click through each part and check its slides one more time.
+7. If you use the remote control, connect the phone now ([SOP 7](#sop-7-remote-control-from-a-phone-or-tablet)).
+8. If you use a clicker, plug it in and press it once with the studio window in front to check it moves the slides. Then press **D** to go back to the default slide.
+
+### During the service
+
+1. When the service starts, leave the **Default slide** up (press **D** if anything else is showing).
+2. When a part begins, **double-click** that part in the Order of service. Its first slide goes live, and the part is framed in gold and shows **Live**.
+3. Move through the slides with **Next ▶** (or Right arrow, Space or the clicker). Watch the **Next** preview to see what comes next. At the end of a part, Next moves on to the next part.
+4. Use these when needed:
+   - **Esc** (Background only) for prayer, or whenever the words should go away.
+   - **C** (Clear text) to take the words off but keep the background; press C again to bring them back.
+   - **D** (Default slide) between parts, or whenever you are unsure.
+   - **1** to **9** to jump to a verse when the song leader skips or repeats one.
+   - **Shift+Right** / **Shift+Left** to jump to the next or previous part.
+5. **If the order changes** (a different hymn, an extra reading): find the item (Ctrl+F for a hymn, Ctrl+L for a Bible passage), click it, then press **Enter** or double-click it to put it straight on the screen. You don't have to change the schedule first.
+6. **Videos:** when a video is live, **Play**, **Pause**, **Restart** and **Volume** show under the Live preview. The sound plays from the computer, so check the sound desk.
+
+Stay calm if something goes wrong: press **D** and the screen shows the default slide while you sort it out.
+
+### After the service
+
+1. Press **D** for the default slide while people leave.
+2. Click **Turn output off**.
+3. If you use the remote control and won't need it until next week, turn it off in **Settings → During the service → Remote control**.
+4. Quit RemnantScreens and turn off the projector. If a pack was changed during the service, quitting asks whether to save the changes in the pack (SOP 9).
+
+---
+
+## SOP 4. Hymns and songs
+
+### Find a hymn
+
+1. Click the **Hymns** tab (or press Ctrl+F / ⌘F).
+2. Type the hymn **number** or part of its **title** in *Hymn number or title*. Press Enter to pick the first match, or click the hymn in the list.
+3. Its slides show in the middle. The hymn's name is on the first slide and its number in a corner of every slide.
+
+To use it: put it in the schedule ([SOP 2](#sop-2-prepare-the-schedule)), or during the service press **Enter** or click **Go live** to show it now.
+
+If the list says *No hymns yet*, the hymnal hasn't been imported. See [Installing and setting up](Install-and-Setup#8-church-name-ccli-number-and-hymnal).
+
+### Add a new song
+
+1. Click the **Songs** tab, then **New song**.
+2. Type or paste the song in the box, following the pattern already there:
+   - the **title** on the first line;
+   - then the **Words:**, **Music:**, **Copyright:** and **CCLI:** lines (leave any empty that you don't know);
+   - then a heading such as **Verse 1**, **Chorus**, **Refrain** or **Bridge** on its own line before each part, with the words under it.
+3. Click **Save**. Each part becomes a slide.
+
+Example:
+
+```text
+Amazing Grace
+Words: John Newton
+Music: American folk melody
+Copyright: Public domain
+CCLI:
+
+Verse 1
+Amazing grace! How sweet the sound
+That saved a wretch like me!
+I once was lost, but now am found;
+Was blind, but now I see.
+
+Verse 2
+'Twas grace that taught my heart to fear,
+And grace my fears relieved;
+How precious did that grace appear
+The hour I first believed!
+```
+
+Only add songs the church has the right to show (for example under its CCLI license, or in the public domain).
+
+**Change a song:** pick it in the Songs tab, click **Edit**, change it and click **Save**, or **Cancel** to leave it as it was.
+
+**Add song files:** **Add song files…** adds `.txt` song files written in the same pattern.
+
+---
+
+## SOP 5. Bible passages and readings
+
+### A Bible passage (King James Version, built in)
+
+1. Click the **Bible** tab (or press Ctrl+L / ⌘L).
+2. Type the reference, such as `John 3:16-18`, `Ps 23` or `1 Cor 13:4-7`, and press Enter or click **Look up**.
+3. The slides show in the middle. A long passage is split between verses onto several slides.
+4. Put it in the schedule, or press Enter / **Go live** to show it now.
+
+If the reference is wrong (such as `John 30:1`), the status bar says what is wrong.
+
+### A reading from a book
+
+Readings are passages from books that you copy from a website and paste into the app.
+
+1. Click the **Readings** tab.
+2. Click **Look up** to open the look-up page in your web browser. (If it says to set the page first, see [Installing and setting up](Install-and-Setup#11-readings-look-up-page).)
+3. Find the passage on the website and copy the paragraphs.
+4. In RemnantScreens, click **Paste a passage** and paste them into the box. Put a blank line between paragraphs.
+5. Fill in where it comes from:
+   - If each pasted paragraph ends with a reference code in curly brackets, such as `{AA 9.1}`, the app reads the book, page and paragraph from it. You don't need to type anything.
+   - Otherwise type the **Book** (such as *Steps to Christ*), the **Page**, and the **Paragraphs**: one number, a range such as `1-5`, or a list such as `1, 3, 5`.
+6. Click **Save**. Each paragraph gets its own slide or slides, with the book, page and paragraph shown on them.
+
+**Change a reading:** pick it in the list and click **Change**. **Delete** removes it (it asks first, and names any schedule that uses it).
+
+---
+
+## SOP 6. Announcements, pictures and videos
+
+### Announcements
+
+1. Click the **Announcements** tab. Each page is one announcement.
+2. Click **+ Page** for a new one (or **Copy page** to start from a copy).
+3. On the page:
+   - **+ Text** adds a text box. Type in it. Select words and press **Ctrl+B / Ctrl+I / Ctrl+U** (⌘B / ⌘I / ⌘U on a Mac), or the **B**, **I** and **U** buttons, for bold, italic and underline; **• List** starts a bulleted list.
+   - **+ Picture…** adds a picture from the computer. **+ Shape** adds a rectangle. **+ YouTube** adds a YouTube video from its link.
+   - Drag things to move them, and drag their corners to resize them.
+4. Pages are saved as you go. **Delete page** removes the page you are on.
+5. **Show this page** puts the page on the sanctuary screen now.
+
+The pages show in order in the schedule's *Announcements* part. Words that don't fit in a box are cut off: make the box bigger or the words smaller. Take old announcements off each week.
+
+### Pictures, videos and guest slides
+
+1. Click the **Media** tab.
+2. Add what you need:
+   - **Add pictures, videos…** adds picture or video files. Videos play best as MP4.
+   - **Add PDF slides…** adds a guest speaker's slides saved as a PDF; each page becomes a slide.
+   - **Add YouTube link…** adds a YouTube video by its link. It needs the internet during the service, and YouTube may show its own buttons or ads.
+3. Click an item to see it, then put it in the schedule ([SOP 2](#sop-2-prepare-the-schedule)).
+
+**Delete** next to an item removes it from the library. It asks first and names any schedule that uses it; that part of the schedule is left empty. Something on the sanctuary screen can't be deleted until something else is shown.
+
+### Freeform slides
+
+The **Freeform** tab is for a set of slides you design yourself, such as a program or a children's story, with text, pictures and shapes on each page. Click **New freeform slides**, give it a name, add pages and layers as for announcements, then click **Done**. Put it in the schedule like any other item.
+
+---
+
+## SOP 7. Remote control from a phone or tablet
+
+The remote control lets someone else, such as the speaker, move the slides from a phone or tablet while the operator watches. Setting it up the first time is in [Installing and setting up](Install-and-Setup#12-remote-control-from-a-phone-or-tablet).
+
+### Each week
+
+1. On the computer: **Settings → During the service → Remote control**, and tick **Let a phone or tablet control the slides** if it isn't ticked. The address and PIN show at the bottom of the window.
+2. Connect the phone to the **same Wi-Fi** as the computer.
+3. Open the remote page on the phone, either:
+   - with the bookmark saved last time; or
+   - by clicking **Show QR code** on the computer and pointing the phone's camera at it; or
+   - by typing the address into the phone's browser, entering the **PIN** and tapping **Connect**.
+4. Give the phone to the speaker and show them:
+   - **Next ▶** and **◀ Previous** move the slides;
+   - **Background only** and **Default slide** do the same as on the computer;
+   - tapping a part of the **Order of service** goes to it.
+5. The operator stays at the computer. The computer's buttons and keys still work, and the screen follows whichever is used last.
+
+### After the service
+
+Turn the remote control off (untick it) if it won't be used until next time. If the PIN has been shared beyond the team, click **New PIN**: every phone is signed out and needs the new PIN.
+
+If the phone says *Can't reach the church computer*, check that it is on the same Wi-Fi and not on mobile data. Church guest Wi-Fi may keep devices apart; use the network the computer is on.
+
+---
+
+## SOP 8. Backing up the library
+
+The library holds everything: hymns, songs, schedules, templates, pictures, videos and settings. Back it up once a month and after big changes (such as importing a hymnal or setting up the default slide).
+
+### Make a backup
+
+1. Click **Settings → Library**, and **Back up library…** under **Back up**.
+2. Choose where to save it: a USB drive, or a folder that is **not** inside the library folder. The file name already has today's date.
+3. Click **Save** and wait. The status bar says how many files went in.
+
+If the status bar names files that couldn't be read, they are probably still in the cloud. Make the library folder available offline (see [Installing and setting up](Install-and-Setup#a-cloud-folder-google-drive-onedrive-dropbox)), wait for the files to download, and back up again.
+
+Keep two or three recent backups, and delete older ones.
+
+### Bring a backup back
+
+Do this only if the library is lost or damaged, or to set up a computer from a backup.
+
+1. Copy the backup zip file to the computer and double-click it to unzip it. Inside is a folder named `RemnantScreens Library`.
+2. Move that folder where the library should live: a folder on the computer, or the cloud folder. In a cloud folder, make it available offline, and check that every folder inside it came across.
+3. In RemnantScreens: **Settings → Library → Choose a different folder…**, and choose the `RemnantScreens Library` folder. The status bar says **Opened the library**.
+4. Check that the hymns, schedules and pictures are there.
+
+---
+
+## SOP 9. Pack a service
+
+A pack is one file that holds one service: its order of service and every hymn, song, picture, video and announcement it uses, with the look of the slides. Use it to run the service on a computer that doesn't have the library, such as a guest speaker's laptop or a spare computer, or keep it on a USB stick in case the library's cloud folder doesn't sync in time.
+
+**Copyright.** A pack holds the words of the hymns and songs and the pictures and videos in the service. Give a pack to another church only where the copyright allows it, for example when both churches have their own CCLI license for the songs in it.
+
+### Make a pack
+
+1. Open the schedule (SOP 2) and check that every part is filled.
+2. Click **Pack…** at the top of the Order of service panel.
+3. Choose where to save it, such as a USB stick, and click **Save**. The file name is the schedule's name with `.rspack` at the end. With videos this can take a minute; the status bar says when it is done and how big the pack is.
+
+A pack has no passwords, PINs or computer settings in it. YouTube videos are only links, so they still need the internet where the pack is run.
+
+### Run a service from a pack
+
+1. On the other computer, open RemnantScreens. If a schedule is open, click **Close**.
+2. Click **Open a pack…** and choose the `.rspack` file. A computer with no library yet has the same button.
+3. The order of service opens with a gold bar at the top that names the pack. Run the service as usual (SOP 3).
+
+The service runs from the pack. Nothing is copied into the library, and the library is not changed. Hymns and songs show the pack's words, even if the library has a different version.
+
+### Change a packed service
+
+You can change the order of service in a pack the same way as any schedule (SOP 2). A part you add comes from this computer's library. If you empty a hymn and put the same hymn back from the Hymns tab, the pack now has the library's version of it.
+
+Changes stay in the pack, never in the library. The bar at the top says **Not saved** until you save them:
+
+- **Save** puts the changes into the pack file.
+- **Save as…** saves a copy as a new pack and leaves the first one as it was.
+
+The Announcements tab and the other tabs still edit the library, not the pack.
+
+### Close the pack
+
+Click **Close pack** to go back to the library. If there are changes that aren't saved, closing the pack or quitting RemnantScreens asks what to do:
+
+- **Save:** put the changes into the pack file.
+- **Save as…:** save them as a new pack.
+- **Don't save:** leave the pack as it was.
+- **Cancel:** stay in the pack.
+
+---
+
+## SOP 10. CCLI usage report
+
+When the church reports its song use to CCLI:
+
+1. Click **Settings → During the service** and go to **CCLI usage report**.
+2. Set **From** and **To** to the dates of the reporting period.
+3. Check the list of songs and how many times each was shown. Songs with a CCLI song number are counted once a day when they go on the screen; public-domain hymns are not counted.
+4. Copy them into CCLI's reporting site, or click **Save as spreadsheet (CSV)…** to save them as a file that opens in Excel, Numbers or Google Sheets.
+
+---
+
+## SOP 11. When something goes wrong
+
+**First, press D.** The default slide goes up and the congregation sees nothing wrong while you sort it out.
+
+| What you see | What to do |
+| --- | --- |
+| Toolbar says *Sanctuary display: not chosen yet* | **Settings → Sanctuary screen**, click **Use for sanctuary** next to the projector, then **Turn output on**. |
+| Toolbar says *Sanctuary display not connected* or *disconnected* | Check the cable and that the projector is on. The output comes back by itself when the screen is plugged in again. |
+| Toolbar says *Sanctuary output is waiting (is the studio window on the sanctuary display?)* | Drag the RemnantScreens window back onto the computer's own screen. |
+| The sanctuary screen shows the same picture as the computer | The screens are mirrored. Set them to extended: see [step 5 of the setup guide](Install-and-Setup#5-connect-the-sanctuary-screen). |
+| The slide is cut off at the edges | **Settings → Sanctuary screen → Show test picture**, then fix the projector's or TV's picture size. Press D afterwards. |
+| The keys or clicker do nothing | Click once on the studio window so it is in front, and click outside any text box. |
+| A hymn isn't in the Hymns tab | Check the number. If it is not in the hymnal files, add it as a song (SOP 4). |
+| A picture, video or song is missing in the schedule | Read the warning at the top of the schedule. Click **Download now**, wait, then **Check again**. |
+| A YouTube video doesn't play | It needs the internet. Check the computer's connection, or skip it with Next. |
+| The phone can't reach the computer | Same Wi-Fi, not mobile data, not guest Wi-Fi. See SOP 7. |
+| The words are too small or the wrong color | **Settings → Look of the slides → Words on the slides** (after the service). |
+| RemnantScreens stops responding | Quit it and open it again. The library, the schedule and the sanctuary screen are remembered. Turn the output on again. |
+| A message says *Close the pack first* | A pack is open. Click **Close pack** at the top of the Order of service panel to go back to the library's schedules. |
+| A pack won't open and says it needs a newer version | It was made with a newer RemnantScreens. Update this computer (see [Installing and setting up](Install-and-Setup#17-updating-to-a-new-version)). |
+| A pack opened but a picture or song is missing | The computer that made it couldn't find that file; the status bar named it when the pack was made. Pack the service again on that computer after fixing it. |
+
+### Reporting a problem
+
+After the service:
+
+1. **Settings → Help and updates → Save problem report…**, and save the file.
+2. Click **Open the report page**, describe what happened and what you were doing, and attach the report file.
+
+The report holds the app's version, the computer's system and the app's own messages. It holds no songs, schedules or names.
+
+---
+
+*This page is copied from [docs/VOLUNTEER-GUIDE.md](https://github.com/offgridvt/RemnantScreens/blob/main/docs/VOLUNTEER-GUIDE.md) each time it changes. To change it, change that file.*
