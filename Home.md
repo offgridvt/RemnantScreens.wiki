@@ -12,7 +12,8 @@ Free, open-source presentation software for church services, for a Mac or a Wind
 
 ## Help
 
-- [Report a problem or ask a question](https://github.com/offgridvt/RemnantScreens/issues)
+- [Ask a question](https://github.com/offgridvt/RemnantScreens/discussions/categories/q-a)
+- [Report a problem or suggest an idea](https://github.com/offgridvt/RemnantScreens/issues)
 - [What changed in each version](https://github.com/offgridvt/RemnantScreens/blob/main/CHANGELOG.md)
 - [The code and the rest of the documentation](https://github.com/offgridvt/RemnantScreens)
 
