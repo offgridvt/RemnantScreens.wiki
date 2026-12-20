@@ -6,6 +6,8 @@ _What the congregation sees: one clean slide, here the first verse of a hymn ove
 
 **[Download the newest version](https://github.com/offgridvt/RemnantScreens/releases/latest)** for Mac or Windows. No GitHub account is needed.
 
+**Start here:** you need a Mac with macOS 11 (Big Sur) or newer, Apple silicon or Intel, or a Windows 10 or Windows 11 PC, with a projector or TV connected as a second screen. The [install and setup guide](Install-and-Setup) takes you from the download to your first service.
+
 ## At a glance
 
 | | |
@@ -94,7 +96,7 @@ _The remote on a phone: what is on the screen, Previous and Next, and the order 
 ## Made for volunteers
 
 - **Easy to learn.** A new volunteer who watched one service found it intuitive.
-- **Step-by-step guides with pictures**: the [Volunteer guide](Volunteer-Guide) for each week, a printable [quick start](https://github.com/offgridvt/RemnantScreens/blob/main/docs/quick-start/RemnantScreens-Volunteer-Quick-Start.pdf) to keep beside the computer, the [install and setup guide](Install-and-Setup) and the [keyboard shortcuts](Keyboard-Shortcuts). **Settings → Help and updates → User guides** opens them.
+- **Step-by-step guides with pictures**: the [Volunteer guide](Volunteer-Guide) for each week, a printable [quick start](https://github.com/offgridvt/RemnantScreens/raw/main/docs/quick-start/RemnantScreens-Volunteer-Quick-Start.pdf) to keep beside the computer, the [install and setup guide](Install-and-Setup) and the [keyboard shortcuts](Keyboard-Shortcuts). **Settings → Help and updates → User guides** opens them.
 - **Updates when you want them.** The app checks for a newer version and asks before doing anything.
 - **Private by default.** Crash reports are off unless the operator says yes, and they leave out the computer's name, user details and file names.
 
